@@ -16,6 +16,30 @@ or
 cd themes git submodule add https://github.com/Jaycebox/hh_promax.git
 ```
 
+hh_promax need `hugo.toml` shoud like this
+
+```
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = "Hh_promax"
+
+[[menu.main]]
+name = "博客"
+url = "/posts/"
+weight = 1
+
+[[menu.main]]
+name = "项目"
+url = "/portfolio/"
+weight = 2
+
+[[menu.main]]
+name = "关于我"
+url = "/about/"
+weight = 3
+```
+
 i suggest my hugo project's `content` dir like this
 ```
 |- content\
