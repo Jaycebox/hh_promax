@@ -16,6 +16,21 @@ or
 cd themes git submodule add https://github.com/Jaycebox/hh_promax.git
 ```
 
+i suggest my hugo project's `content` dir like this
+```
+|- content\
+|-- about\
+|---- _index.md
+|-- portfolio\
+|---- _index.md
+|---- portfolio1.md
+|---- portfolio2.md
+|-- posts\
+|---- _index.md
+|---- post1.md
+|---- post2.md
+```
+
 ## License
 You can do anything.
 
